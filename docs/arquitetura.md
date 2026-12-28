@@ -43,6 +43,59 @@ O sistema roda no computador da empresa. A equipe usa o navegador, e os dados fi
 
 **Migrações que só acrescentam.** Versões novas criam tabelas e colunas e não removem as existentes. Migrações de versões maiores fazem uma cópia do banco antes.
 
+## Organização do código
+
+| Pasta | Conteúdo |
+|---|---|
+| `client` | Interface: páginas, componentes, gráficos e a página da diretoria |
+| `server` | Rotas, autenticação, banco, importadores, documentos e atualização |
+| `shared` | Regras de comissão, risco, previsão, cenários e permissões, usadas dos dois lados |
+| `instalador` | Inicialização, instalação no Windows e empacotamento |
+| `scripts` | Geração da versão de produção e publicação |
+| `tests` | Testes automatizados |
+
+## O que acontece ao registrar um pagamento
+
+```mermaid
+sequenceDiagram
+  participant T as Tela
+  participant A as API
+  participant R as Regras
+  participant B as Banco
+  T->>A: Valor, data e forma
+  A->>A: Confere sessão e permissão
+  A->>B: Procura duplicidade e lê os saldos
+  alt Precisa de confirmação
+    A-->>T: Motivo do conflito
+    T->>A: Confirmação e justificativa
+  end
+  A->>R: Distribui pelos aportes mais antigos
+  A->>B: Grava lançamento, alocações e auditoria
+  A-->>T: Situação atualizada
+```
+
+As gravações ocorrem em uma única transação. Se uma falha, nenhuma vale.
+
+## Desempenho
+
+- A carteira calculada fica em memória e só é refeita quando algum dado muda.
+- As páginas são baixadas quando abertas, e as respostas são comprimidas.
+- Buscas e filtros da carteira rodam no navegador, sem nova chamada ao servidor.
+
+## Tolerância a falhas
+
+- Um erro inesperado é registrado, e o servidor continua no ar.
+- Se o servidor cair, a tela avisa e se reconecta quando ele voltar.
+- Só uma instância é executada por vez.
+- Uma versão nova que não abre é desfeita automaticamente.
+
+## Limites conhecidos
+
+- Foi feito para uso local. Para várias pessoas ao mesmo tempo, em lugares diferentes, precisa ser hospedado com HTTPS.
+- O SQLite permite uma gravação por vez, o que atende a equipes pequenas.
+- A página da diretoria depende do computador ligado.
+- Não há integração com bancos: saldos e recebimentos são informados ou importados.
+
 ## Tamanho do projeto
 
 - Cerca de 90 arquivos TypeScript de interface, servidor e regras.

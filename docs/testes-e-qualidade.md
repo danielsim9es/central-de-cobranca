@@ -19,3 +19,34 @@ Na versão 2.3.1, os **140 testes automatizados** passam.
 - **Casos de recusa:** duplicidade, valor acima do saldo, data futura e falta de permissão têm testes próprios.
 - **Migração:** bancos de versões anteriores são abertos para confirmar que nada se perde.
 - **Mesmos totais:** o Excel da cobrança é comparado com o PDF.
+
+## Ferramentas
+
+| Ferramenta | Uso |
+|---|---|
+| **Vitest** | Executa os testes |
+| **Supertest** | Faz as chamadas à API |
+| **TypeScript** | Confere os tipos da interface, do servidor e das regras |
+
+## Riscos e como são testados
+
+| Risco | Verificação |
+|---|---|
+| Contar o mesmo dinheiro duas vezes | Saldo bancário com pagamentos anteriores e posteriores à data de referência, e vínculo repetido |
+| Perder dados ao atualizar | Abertura de bancos antigos e volta à versão anterior |
+| Importação errada | Reenvio do mesmo arquivo, linhas corrigidas e linhas removidas |
+| Acesso indevido | Perfis sem permissão, link vencido, revogado e protegido por senha |
+| Vazamento pelo link | Conferência de que dados internos não aparecem na resposta |
+| Pacote adulterado | Arquivo alterado e chave diferente |
+
+## Antes de publicar uma versão
+
+1. Conferência de tipos sem erros.
+2. Todos os testes aprovados.
+3. Geração de produção e abertura do pacote final.
+4. Conferência visual das telas alteradas.
+5. Backup da versão anterior.
+
+## O que não é coberto
+
+Os testes automatizados não abrem as telas em um navegador. A conferência visual é manual.

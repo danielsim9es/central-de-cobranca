@@ -28,7 +28,7 @@ A cobrança era feita em planilhas, com muitos aportes, percentuais diferentes p
 | ![Central de Cobrança](imagens/06-central-cobranca.png) **Central de Cobrança** | ![Previsão semanal](imagens/09-previsao-semanal.png) **Previsão financeira semanal** |
 | ![Cenários](imagens/11-cenarios.png) **Cenários** | ![Página da diretoria](imagens/13-diretoria.png) **Página da diretoria** |
 
-As 13 telas estão na [galeria](docs/telas.md).
+As 45 imagens estão na [galeria](docs/telas.md), e o [manual de uso](docs/manual/README.md) explica cada módulo.
 
 ## Tecnologias
 
@@ -43,14 +43,24 @@ As 13 telas estão na [galeria](docs/telas.md).
 
 ## Documentação
 
+**Para usar**
+
 | Documento | Conteúdo |
 |---|---|
-| [Funcionalidades](docs/funcionalidades.md) | Os módulos e o que cada um resolve |
+| [Manual de uso](docs/manual/README.md) | 11 capítulos, do primeiro acesso às dúvidas comuns |
 | [Telas](docs/telas.md) | Galeria com a base fictícia |
-| [Arquitetura](docs/arquitetura.md) | Componentes, camadas e decisões técnicas |
-| [Modelo de dados](docs/modelo-de-dados.md) | Entidades e relacionamentos |
+| [Glossário](docs/glossario.md) | Termos usados no sistema |
+
+**Para entender e manter**
+
+| Documento | Conteúdo |
+|---|---|
+| [Arquitetura](docs/arquitetura.md) | Componentes, decisões técnicas e limites |
 | [Regras de negócio](docs/regras-de-negocio.md) | Cálculos, previsão, risco e integridade |
-| [Segurança](docs/seguranca.md) | Autenticação, perfis, auditoria e proteção dos dados |
+| [Modelo de dados](docs/modelo-de-dados.md) | Entidades, relacionamentos e dicionário de dados |
+| [API](docs/api.md) | Rotas, permissões e códigos de erro |
+| [Segurança](docs/seguranca.md) | Autenticação, matriz de permissões e proteção dos dados |
+| [Instalação e operação](docs/instalacao-e-operacao.md) | Instalar, atualizar, copiar e mudar de computador |
 | [Acesso e atualizações](docs/acesso-e-atualizacoes.md) | Chave de acesso renovável e entrega de versões |
 | [Testes e qualidade](docs/testes-e-qualidade.md) | O que é testado e como |
 | [Histórico de versões](docs/historico-de-versoes.md) | Evolução do produto |
