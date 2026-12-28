@@ -61,4 +61,4 @@ O programa fica em um repositório privado, lido com uma chave de acesso que tem
 
 ## Direitos
 
-© 2026 LS Nogueira. Todos os direitos reservados. Consulte [LICENSE](LICENSE).
+© 2026 Connectehcode. Todos os direitos reservados. Consulte [LICENSE](LICENSE).
