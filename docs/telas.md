@@ -2,7 +2,7 @@
 
 [Voltar ao início](../README.md)
 
-As imagens foram feitas no sistema real, aberto com uma **base fictícia** criada só para esta demonstração. Nomes, empresas, valores e percentuais são inventados. O nome do módulo de operação sazonal foi trocado por um nome genérico.
+As imagens foram feitas no sistema real, aberto com uma **base fictícia** criada só para esta demonstração. Nomes, empresas, valores e percentuais são inventados. A marca e o nome do módulo de operação sazonal foram trocados por versões genéricas.
 
 ## Entrada
 

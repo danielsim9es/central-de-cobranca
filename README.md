@@ -1,6 +1,6 @@
 # Central Inteligente de Cobrança e Recebíveis
 
-Sistema web de gestão de cobrança, recebíveis e previsão de caixa, feito para a **LS Nogueira**, que capta recursos para projetos por leis de incentivo e recebe comissão sobre os aportes.
+Sistema web de gestão de cobrança, recebíveis e previsão de caixa, feito para uma empresa que capta recursos para projetos por leis de incentivo e recebe comissão sobre os aportes.
 
 ![Dashboard Executivo](imagens/02-dashboard.png)
 
